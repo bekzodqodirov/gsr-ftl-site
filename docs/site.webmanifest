@@ -1,0 +1,29 @@
+{
+ "name": "GSR FTL — fura va konteyner",
+ "short_name": "GSR FTL",
+ "lang": "uz",
+ "description": "Full trucks and containers from China to Uzbekistan",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#0b0b0d",
+ "theme_color": "#0b0b0d",
+ "icons": [
+  {
+   "src": "/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
