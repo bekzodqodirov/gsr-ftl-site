@@ -25,7 +25,7 @@ T = {
     "mbar_q": "Narx so'rash",
     "mbar_call": "Qo'ng'iroq",
     "hello": "Assalomu alaykum! GSR FTL saytidan yozyapman: katta yuk uchun narx bilmoqchiman.",
-    "hmeta": "GSR Logistics'ning katta yuklar yo'nalishi · 2018 dan beri · Dushanba–shanba, 9:00–19:00",
+    "hmeta": "So'rovga odatda 15 daqiqada javob beramiz · Dushanba–shanba, 9:00–19:00 · 2018 dan beri",
     "city": {"tas": "Toshkent", "ala": "Olmaota", "khg": "Xorgos", "urc": "Urumchi", "yiw": "Ivu"},
     "manifest": {
         "h": "Yuk varaqasi", "r": "CN → UZ",
@@ -71,7 +71,7 @@ T = {
                         "Fura va konteyner variantlari, muddati bilan",
                         "Yukingiz, narx va navbatga qarab tanlangan chegara va marshrut",
                         "Taklif 1 hafta amal qiladi, to'lov 100% yuk kelgandan keyin"],
-                "mgr_l": "Savdo menejeri", "office_l": "Ofis",
+                "mgr_l": "Savdo menejeri", "reply": "Ish vaqtida odatda 15 daqiqada javob beradi", "office_l": "Ofis",
                 "addr": "Toshkent, Shayxontohur tumani, Alisher Navoiy ko'chasi 27 (Alisher Navoiy metrosi yonida)",
                 "map": "Xaritada", "hours": "Dushanba–shanba, 9:00–19:00"},
     "addr": {"yiwu_h": "Ivu ombori (asosiy)", "yiwu_note": "Qabul qiluvchi va telefon", "gz_h": "Guanchjou qabul punkti",
@@ -160,6 +160,8 @@ Q_GTD = ("Rasmiylashtirish qancha vaqt oladi?",
          "Hujjatlar to'liq bo'lsa, GTD 1 ish kunida chiqadi; amalda Yallama postida 2–5 kun.")
 Q_CERT = ("Sertifikat har doim kerakmi?",
           "Yo'q, TN VED kodiga bog'liq. Elektr tovarlar, bolalar tovarlari, kosmetika va oziq-ovqat uchun kerak va u yuk chiqarilishidan oldin tayyor bo'lishi shart.")
+Q_REPLY = ("So'rovga qancha tez javob berasiz?",
+           "Ish vaqtida (dushanba–shanba, 9:00–19:00) odatda 15 daqiqada javob beramiz. Narxni tezroq olish uchun yuk nomi, hajmi, og'irligi va shaharni bitta xabarda yozing.")
 Q_QUOTE_TIME = ("Yozma taklif qancha amal qiladi?",
                 "Yuk ro'yxati, hajm va og'irlikni bersangiz, yakuniy yozma taklif tayyorlaymiz. U 1 hafta amal qiladi.")
 Q_TRACK = ("Yuk yo'lda qayerdaligini qanday bilaman?",
@@ -172,7 +174,7 @@ Q_AIR = ("Avia bilan ham katta partiya yuborsa bo'ladimi?",
          "Ha, %AVIA_MIN% kg dan: Pekin, Urumchi va Guanchjoudan, 5–10 kun. Yuk mos bo'lsa, charter reys ham tashkil qilamiz. Batafsil: <a href=\"https://avia.gsrlogistics.uz/\">avia.gsrlogistics.uz</a>.")
 
 FAQ = [
-    ("Umumiy", [Q_SMALL, Q_WHICH, Q_PAY, Q_QUOTE_TIME, Q_INS, Q_FIXED, Q_AIR]),
+    ("Umumiy", [Q_SMALL, Q_WHICH, Q_PAY, Q_REPLY, Q_QUOTE_TIME, Q_INS, Q_FIXED, Q_AIR]),
     ("Fura", [Q_TRUCK_PRICE, Q_TRUCK_TYPES, Q_DAYS, Q_TRANSSHIP, Q_HALF, Q_WAIT, Q_CONSOL, Q_REGION]),
     ("Konteyner", [Q_CONT_PRICE, Q_TYPES, Q_STATIONS, Q_BORDER, Q_RETURN, Q_LCL_RAIL]),
     ("Bojxona va hujjatlar", [Q_CUSTOMS, Q_DOCS, Q_CERT, Q_GTD, Q_VALUE, Q_IMPORTER]),
@@ -399,7 +401,7 @@ PAGES = {
                                                     "Bepul kunlar: fura 3 kun, konteyner 14 kun"]),
                      "b": ("To'lov usullari", ["Naqd (so'mda)", "Bank kartasi", "Yuridik shaxslar uchun hisob-faktura orqali"]),
                      "note": "Taklif 1 hafta amal qiladi. Keyin narx temir yo'l va fura tariflariga qarab yangilanadi."}),
-            ("faq", {"id": "faq", "eb": "Savollar", "h": "Ish tartibi bo'yicha savollar", "items": [Q_PAY, Q_QUOTE_TIME, Q_TRACK, Q_FIXED, Q_INS, Q_WAIT, Q_RETURN]}),
+            ("faq", {"id": "faq", "eb": "Savollar", "h": "Ish tartibi bo'yicha savollar", "items": [Q_PAY, Q_REPLY, Q_QUOTE_TIME, Q_TRACK, Q_FIXED, Q_INS, Q_WAIT, Q_RETURN]}),
             CONTACT,
         ],
     },
