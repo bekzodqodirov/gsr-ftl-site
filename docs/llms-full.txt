@@ -10,7 +10,7 @@ Key facts (December 2026):
 - Scale: 100+ trucks and containers a month; 400+ clients of GSR Logistics.
 - Customs in Uzbekistan: HS code selection, duty 0–30% (doubled without a certificate of origin), 12% VAT, documents, customs declaration.
 - In China: main warehouse in Yiwu (consolidation of several suppliers, inspection, labelling), receiving point in Guangzhou, Kashgar.
-- Sales contact: Telegram https://t.me/bekzodGSR, phone and WhatsApp +998 90 240 50 77. Office +998 95 018 33 33, 27 Alisher Navoi street, Shaykhontohur district, Tashkent 100011, Mon–Sat 9:00–19:00.
+- Sales contact: Telegram https://t.me/bekzodGSR, phone and WhatsApp +998 90 240 50 77; requests are usually answered within 15 minutes in working hours. Office +998 95 018 33 33, 27 Alisher Navoi street, Shaykhontohur district, Tashkent 100011, Mon–Sat 9:00–19:00.
 
 ## Oʻzbekcha (uz) — https://ftl.gsrlogistics.uz/
 
@@ -52,6 +52,9 @@ A: Konteyner odatda arzonroq, lekin temir yoʻlda 20–35 kun yuradi. Fura tezro
 
 Q: Toʻlov qanday qilinadi?
 A: Toʻlov 100% yuk kelgandan keyin. Naqd (soʻmda), bank kartasi yoki yuridik shaxslar uchun hisob-faktura orqali.
+
+Q: Soʻrovga qancha tez javob berasiz?
+A: Ish vaqtida (dushanba–shanba, 9:00–19:00) odatda 15 daqiqada javob beramiz. Narxni tezroq olish uchun yuk nomi, hajmi, ogʻirligi va shaharni bitta xabarda yozing.
 
 Q: Yozma taklif qancha amal qiladi?
 A: Yuk roʻyxati, hajm va ogʻirlikni bersangiz, yakuniy yozma taklif tayyorlaymiz. U 1 hafta amal qiladi.
@@ -179,6 +182,9 @@ A: Контейнер обычно дешевле, но идёт по желез
 Q: Как происходит оплата?
 A: Оплата 100% после прибытия груза. Наличными (в сумах), банковской картой или по счёт-фактуре для юрлиц.
 
+Q: Как быстро вы отвечаете на запрос?
+A: В рабочее время (понедельник–суббота, 9:00–19:00) обычно за 15 минут. Чтобы получить цену быстрее, напишите груз, объём, вес и город одним сообщением.
+
 Q: Сколько действует письменное предложение?
 A: Пришлите список груза, объём и вес, и мы подготовим итоговое письменное предложение. Оно действует 1 неделю.
 
@@ -278,6 +284,9 @@ A: No. GSR FTL only handles full trucks, full containers and air shipments from 
 Q: How do I pay?
 A: 100% after the cargo arrives. Cash (in UZS), bank card, or invoice for companies.
 
+Q: How fast do you reply to a request?
+A: Usually within 15 minutes in working hours (Monday–Saturday, 9:00–19:00 Tashkent time). To get a price faster, send the cargo, volume, weight and city in one message.
+
 Q: How long is a written quote valid?
 A: Send the cargo list, volume and weight, and we prepare the final written quote. It is valid for 1 week.
 
@@ -348,6 +357,9 @@ A: 不接。GSR FTL 只做整车、整柜和200公斤以上空运。不足10立�
 
 Q: 怎么付款？
 A: 货物到达后100%付款。可用现金（苏姆）、银行卡，公司客户可凭发票付款。
+
+Q: 询价后多久回复？
+A: 工作时间（塔什干时间周一至周六 9:00–19:00）通常15分钟内回复。请在一条消息里写明货物、体积、重量和城市，报价更快。
 
 Q: 书面报价有效期多久？
 A: 提供货物清单、体积和重量后，我们出具正式书面报价，有效期1周。

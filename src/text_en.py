@@ -24,7 +24,7 @@ T = {
     "mbar_q": "Get a quote",
     "mbar_call": "Call",
     "hello": "Hello! I'm writing from the GSR FTL website: I need a price for a large shipment.",
-    "hmeta": "Bulk cargo division of GSR Logistics · since 2018 · Mon–Sat, 9:00–19:00 (Tashkent)",
+    "hmeta": "We usually reply within 15 minutes · Mon–Sat, 9:00–19:00 (Tashkent) · since 2018",
     "city": {"tas": "Tashkent", "ala": "Almaty", "khg": "Khorgos", "urc": "Urumqi", "yiw": "Yiwu"},
     "manifest": {
         "h": "Cargo manifest", "r": "CN → UZ",
@@ -69,7 +69,7 @@ T = {
                         "Truck and container options with transit times",
                         "The border and route chosen for your cargo, price and queues",
                         "1 week validity, and payment 100% after the cargo arrives"],
-                "mgr_l": "Sales manager", "office_l": "Office",
+                "mgr_l": "Sales manager", "reply": "Usually replies within 15 minutes in working hours", "office_l": "Office",
                 "addr": "Tashkent, Shaykhontohur district, 27 Alisher Navoi street (next to Alisher Navoi metro)",
                 "map": "Map", "hours": "Monday–Saturday, 9:00–19:00 (Tashkent time)"},
     "addr": {"yiwu_h": "Yiwu warehouse (main)", "yiwu_note": "Receiver and phone", "gz_h": "Guangzhou receiving point",
@@ -107,7 +107,7 @@ Key facts (December 2026):
 - Scale: 100+ trucks and containers a month; 400+ clients of GSR Logistics.
 - Customs in Uzbekistan: HS code selection, duty 0–30% (doubled without a certificate of origin), 12% VAT, documents, customs declaration.
 - In China: main warehouse in Yiwu (consolidation of several suppliers, inspection, labelling), receiving point in Guangzhou, Kashgar.
-- Sales contact: Telegram https://t.me/%TG%, phone and WhatsApp %TEL_H%. Office %TELO_H%, 27 Alisher Navoi street, Shaykhontohur district, Tashkent 100011, Mon–Sat 9:00–19:00.""",
+- Sales contact: Telegram https://t.me/%TG%, phone and WhatsApp %TEL_H%; requests are usually answered within 15 minutes in working hours. Office %TELO_H%, 27 Alisher Navoi street, Shaykhontohur district, Tashkent 100011, Mon–Sat 9:00–19:00.""",
 }
 
 ROUTE_KZ = {"h": "Truck via Kazakhstan", "meta": "Khorgos border, example",
@@ -155,6 +155,8 @@ Q_DOCS = ("Which documents are needed?",
           "A foreign trade contract registered in the EEISVO (E-Contract) system, invoice, packing list, CMR (truck) or SMGS (rail), certificate of origin and, if required, a certificate of conformity or sanitary (SES) conclusion. We help prepare them.")
 Q_INS = ("Is the cargo insured?",
          "Optional: from 0.5% of the cargo value.")
+Q_REPLY = ("How fast do you reply to a request?",
+           "Usually within 15 minutes in working hours (Monday–Saturday, 9:00–19:00 Tashkent time). To get a price faster, send the cargo, volume, weight and city in one message.")
 Q_QUOTE_TIME = ("How long is a written quote valid?",
                 "Send the cargo list, volume and weight, and we prepare the final written quote. It is valid for 1 week.")
 Q_AIR = ("Can I send a large shipment by air?",
@@ -163,7 +165,7 @@ Q_FIXED = ("Can I get a fixed price for monthly shipments?",
            "Yes: for importers shipping one or more containers or trucks a month, price and schedule are agreed in advance. GSR ships over 100 trucks and containers a month.")
 
 FAQ = [
-    ("General", [Q_SMALL, Q_PAY, Q_QUOTE_TIME, Q_WHICH, Q_INS, Q_FIXED, Q_AIR]),
+    ("General", [Q_SMALL, Q_PAY, Q_REPLY, Q_QUOTE_TIME, Q_WHICH, Q_INS, Q_FIXED, Q_AIR]),
     ("Full truck", [Q_TRUCK_PRICE, Q_TRUCK_TYPES, Q_TRANSSHIP, Q_HALF, Q_WAIT, Q_REGION]),
     ("Container", [Q_CONT_PRICE, Q_TYPES, Q_STATIONS, Q_BORDER, Q_RETURN]),
     ("Customs", [Q_CUSTOMS, Q_DOCS]),

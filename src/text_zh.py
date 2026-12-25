@@ -24,7 +24,7 @@ T = {
     "mbar_q": "获取报价",
     "mbar_call": "电话",
     "hello": "您好！我从 GSR FTL 网站联系您，想咨询大货运价。",
-    "hmeta": "GSR Logistics 大货运输事业部 · 2018年起 · 周一至周六 9:00–19:00（塔什干时间）",
+    "hmeta": "通常15分钟内回复 · 周一至周六 9:00–19:00（塔什干时间）· 2018年起",
     "city": {"tas": "塔什干", "ala": "阿拉木图", "khg": "霍尔果斯", "urc": "乌鲁木齐", "yiw": "义乌"},
     "manifest": {
         "h": "货运单", "r": "CN → UZ",
@@ -69,7 +69,7 @@ T = {
                         "整车和整柜方案及时效",
                         "根据货物、价格和排队情况选择的口岸和路线",
                         "有效期1周，货到后付款100%"],
-                "mgr_l": "销售经理", "office_l": "办公室",
+                "mgr_l": "销售经理", "reply": "工作时间内通常15分钟内回复", "office_l": "办公室",
                 "addr": "塔什干市 Shaykhontohur 区 Alisher Navoi 街27号（Alisher Navoi 地铁站旁）",
                 "map": "地图", "hours": "周一至周六 9:00–19:00（塔什干时间）"},
     "addr": {"yiwu_h": "义乌仓库（主仓）", "yiwu_note": "收货人和电话", "gz_h": "广州收货点",
@@ -141,6 +141,8 @@ Q_DOCS = ("需要哪些单证？",
           "在乌兹别克斯坦外贸电子系统（EEISVO / E-Contract）登记的外贸合同、发票、装箱单、CMR（公路）或 SMGS（铁路）运单、原产地证书，必要时还需合格证书或卫生（SES）结论。我们协助准备。")
 Q_INS = ("货物可以投保吗？",
          "可以选择投保：按货值0.5%起。")
+Q_REPLY = ("询价后多久回复？",
+           "工作时间（塔什干时间周一至周六 9:00–19:00）通常15分钟内回复。请在一条消息里写明货物、体积、重量和城市，报价更快。")
 Q_QUOTE_TIME = ("书面报价有效期多久？",
                 "提供货物清单、体积和重量后，我们出具正式书面报价，有效期1周。")
 Q_AIR = ("大批量货物可以走空运吗？",
@@ -151,7 +153,7 @@ Q_SUPPLIER = ("我是中国供应商，怎么把货交给你们？",
               "把货送到义乌仓库或广州收货点（地址见本页），并在每个箱子上写明乌兹别克斯坦客户的GS编码。整车或整柜也可以直接到工厂装货。")
 
 FAQ = [
-    ("基本问题", [Q_SMALL, Q_PAY, Q_QUOTE_TIME, Q_WHICH, Q_INS, Q_FIXED, Q_AIR]),
+    ("基本问题", [Q_SMALL, Q_PAY, Q_REPLY, Q_QUOTE_TIME, Q_WHICH, Q_INS, Q_FIXED, Q_AIR]),
     ("整车", [Q_TRUCK_PRICE, Q_TRUCK_TYPES, Q_TRANSSHIP, Q_HALF, Q_WAIT, Q_REGION]),
     ("集装箱", [Q_CONT_PRICE, Q_TYPES, Q_STATIONS, Q_BORDER, Q_RETURN]),
     ("清关与单证", [Q_CUSTOMS, Q_DOCS]),

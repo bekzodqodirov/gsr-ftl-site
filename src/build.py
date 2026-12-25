@@ -491,7 +491,7 @@ def s_contact(c, d, cls, sid):
     C = c.T["contact"]
     mgr = (f'<div class="mgr"><span class="l">{ic("brief")}{C["mgr_l"]}</span>'
            f'<a class="h" href="https://t.me/{K.TG_SALES}" target="_blank" rel="noopener">@{K.TG_SALES}</a>'
-           f'<a class="p" href="tel:{K.TEL_SALES}">{K.TEL_SALES_H}</a>'
+           f'<a class="p" href="tel:{K.TEL_SALES}">{K.TEL_SALES_H}</a><span class="mrt">{ic("clock")}{C["reply"]}</span>'
            f'<div class="acts">{btn_tg(c, "b-white")}{btn_call("b-ghost", c.T["btn_call"])}{btn_wa() if K.TEL_WA == K.TEL_SALES else ""}</div></div>')
     wa = "" if K.TEL_WA == K.TEL_SALES else f' · WhatsApp{c.co}<a href="https://wa.me/{K.TEL_WA.lstrip("+")}" target="_blank" rel="noopener">{K.TEL_WA_H}</a>'
     info = (f'<div class="cinfo"><span>{C["office_l"]}{c.co}<a href="tel:{K.TEL_OFFICE}">{K.TEL_OFFICE_H}</a>{wa}</span>'
