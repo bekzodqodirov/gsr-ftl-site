@@ -91,6 +91,12 @@ if (C) {
     });
   }
 
+  /* "ask the price" links (manifest card): pick that transport in the quote form */
+  document.querySelectorAll('[data-qm]').forEach(a => a.addEventListener('click', () => {
+    const r = document.querySelector('input[name="qm"][value="' + a.dataset.qm + '"]');
+    if (r) r.checked = true;
+  }));
+
   /* quote form: builds a message and opens the sales manager in Telegram */
   const lead = $('lead');
   if (lead) {
