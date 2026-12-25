@@ -3,7 +3,7 @@ Faktlar: gsrlogistics.uz (2026-12-15 tekshirildi) va egasi. %TG%, %TEL_H% kabi b
 
 STEPS = [
     ("So'rov", "Yuk nomi, hajmi (m³), og'irligi, zavod shahri va qachon tayyor bo'lishini yozasiz."),
-    ("Yozma taklif", "Narx, muddat, marshrut va narxga nima kirishi yozilgan taklif 1–2 ish kunida tayyor bo'ladi va 1 hafta amal qiladi."),
+    ("Yozma taklif", "Narx, muddat, marshrut va narxga nima kirishi yozilgan taklif. U 1 hafta amal qiladi."),
     ("Shartnoma va hujjatlar", "Shartnoma tuzamiz, EEISVO shartnomasi, invoys va packing listni tayyorlashga yordam beramiz."),
     ("Xitoyda yuklash", "Fura yoki konteyner zavodga keladi yoki yuk Ivu omborida yig'iladi. Xohlasangiz, tekshiruv va foto-hisobot."),
     ("Yo'lda kuzatuv", "Menejer har bosqichda xabar beradi: yuklash, chegara, tranzit, O'zbekiston posti."),
@@ -31,8 +31,8 @@ T = {
         "h": "Yuk varaqasi", "r": "CN → UZ",
         "rows": [
             ("FTL", "Butun fura, har qanday tur", "150 m³ va 29 t gacha", "narx KP'da", True),
-            ("40HQ", "Konteyner, 40 fut", "67–76 m³ · 27 t gacha", "5 200–6 800 $", False),
-            ("20GP", "Konteyner, 20 fut", "~33 m³ · 27 t gacha", "2 800–5 500 $", False),
+            ("40HQ", "Konteyner, 40 fut", "67–76 m³ · 27 t gacha", "narx KP'da", False),
+            ("20GP", "Konteyner, 20 fut", "~33 m³ · 27 t gacha", "narx KP'da", False),
             ("AIR", "Katta avia partiya", "%AVIA_MIN% kg dan · Pekin, Urumchi, Guanchjou", "5–10 kun", False),
         ],
         "foot_l": "To'lov yuk kelgandan keyin", "foot_r": "100%",
@@ -47,7 +47,7 @@ T = {
              "caps": ["Fura: 150 m³ va 29 t gacha (turiga va o'qlariga qarab)", "40HQ: 67–76 m³, 27 t gacha", "20GP: ~33 m³, 27 t gacha", "Avia: %AVIA_MIN% kg dan"],
              "res_k": "Sizga mos variantlar", "go": "Shu hajm bilan narx so'rash"},
     "js": {"truck": "fura", "truckSub": "150 m³ / 29 t gacha, faqat sizning yukingiz", "fromFmt": "{} dan", "perAll": "hammasi uchun",
-           "inQuote": "Narx KP'da", "quoteSub": "marshrutga bog'liq", "contSub": "Temir yo'l, 20–35 kun", "approx": "taxminiy, 08.09.2026",
+           "inQuote": "Narx KP'da", "quoteSub": "marshrutga bog'liq", "contSub": "Temir yo'l, 20–35 kun", "approx": "taxminiy",
            "air": "Katta avia partiya", "airSub": "5–10 kun, %AVIA_MIN% kg dan", "airLink": "avia narxlari",
            "lcl": "Yig'ma yuk", "lclSub": "Kichik hajm m³ bo'yicha arzonroq",
            "tipSmall": "10 m³ dan kichik yuk uchun butun fura yoki konteyner qimmatga tushadi: yig'ma yuk arzonroq.",
@@ -66,7 +66,7 @@ T = {
               "note": "Tugma Telegram'ni tayyor xabar bilan ochadi, sayt hech narsani saqlamaydi. Telegram bo'lmasa: %TEL_H%.",
               "sent": "Xabar tayyor. Telegram ochilmasa, matnni nusxalab yuboring:", "open": "Telegram'da ochish", "copy": "Nusxalash"},
     "contact": {"eb": "Narx so'rash", "h": "Yukingiz uchun yozma taklif oling",
-                "intro": "Yuk, hajm va shaharni yozing: menejer narx, muddat va marshrutni 1–2 ish kunida yozma beradi. Taklif 1 hafta amal qiladi, to'lov yuk kelgandan keyin.",
+                "intro": "Yuk, hajm va shaharni yozing: menejer narx, muddat va marshrutni yozma beradi. Taklif 1 hafta amal qiladi, to'lov yuk kelgandan keyin.",
                 "mgr_l": "Savdo menejeri", "office_l": "Ofis",
                 "addr": "Toshkent, Shayxontohur tumani, Alisher Navoiy ko'chasi 27 (Alisher Navoiy metrosi yonida)",
                 "map": "Xaritada", "hours": "Dushanba–shanba, 9:00–19:00"},
@@ -89,7 +89,7 @@ T = {
            "truck_name": "Xitoydan O'zbekistonga butun fura (FTL)",
            "truck_desc": "Faqat bitta mijoz yuki bilan fura (150 m³ va 29 t gacha, yukka mos har qanday tur): Xitoyning istalgan joyidan O'zbekistonning istalgan joyigacha, bojxona bilan. To'lov 100% yuk kelgandan keyin.",
            "cont_name": "Xitoydan Toshkentga temir yo'l konteyneri (20GP, 40HQ)",
-           "cont_desc": "To'liq konteyner (20GP, 40GP, 40HQ, 45HQ) temir yo'lda Qozog'iston orqali, Xitoyning istalgan stansiyasidan O'zbekistonning istalgan stansiyasigacha: 20GP taxminan 2 800–5 500 $, 40HQ 5 200–6 800 $, 20–35 kun, 27 t gacha.",
+           "cont_desc": "To'liq konteyner (20GP, 40GP, 40HQ, 45HQ) temir yo'lda Qozog'iston orqali, Xitoyning istalgan stansiyasidan O'zbekistonning istalgan stansiyasigacha: 20–35 kun, 27 t gacha, narx so'rov bo'yicha.",
            "cust_name": "Bojxona rasmiylashtiruvi (Xitoy importi)",
            "cust_desc": "TN VED kodini tanlash, boj va 12% QQSni oldindan hisoblash, shartnoma, invoys, sertifikat va GTD.",
            "audience": "Ulgurji importyorlar, distribyutorlar va ishlab chiqaruvchilar"},
@@ -111,7 +111,7 @@ Q_SMALL = ("Kichik yuk bilan ishlaysizmi?",
 Q_TRUCK_PRICE = ("Butun fura qancha turadi?",
                  "Narx yuklash shahri, chegara, fura turi, yuk va mavsumga bog'liq. Har bir xizmatni (yo'l, bojxona, yetkazish, sug'urta) alohida yoki hammasini bitta paketda hisoblaymiz. Yozma taklif 1 hafta amal qiladi. So'rov qoldiring yoki Telegram'da @%TG% ga yozing.")
 Q_CONT_PRICE = ("Konteyner qancha turadi?",
-                "Taxminan: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $ (gsrlogistics.uz, 08.09.2026). Temir yo'l tariflari har oy o'zgaradi, yakuniy narx so'rovdan keyin 1–2 kunda beriladi.")
+                "Narxni so'rov bo'yicha aytamiz: temir yo'l tariflari tez-tez o'zgaradi. Narx konteyner turi, jo'natish stansiyasi, yuk og'irligi va mavsumga bog'liq va O'zbekistondagi stansiyagacha beriladi. Yozma taklif 1 hafta amal qiladi.")
 Q_WHICH = ("Fura yoki konteyner: qaysi biri foydali?",
            "Konteyner odatda arzonroq, lekin temir yo'lda 20–35 kun yuradi. Fura tezroq va eshikdan eshikkacha boradi. Ikkala variantni bitta taklifda solishtirib beramiz.")
 Q_CUSTOMS = ("Bojxonani kim rasmiylashtiradi?",
@@ -121,7 +121,7 @@ Q_DOCS = ("Qaysi hujjatlar kerak?",
 Q_DAYS = ("Fura necha kunda keladi?",
           "Muddat yuklash shahri, chegara va mavsumga bog'liq: aniq muddat taklifda yoziladi. Xitoy Yangi yili (yanvar oxiri — fevral), 1–7 oktyabr bayramlari va 11.11 dan keyingi haftalarda yo'l 7–10 kunga uzayishi mumkin.")
 Q_CONSOL = ("Bir nechta zavod yukini bitta furaga yig'sa bo'ladimi?",
-            "Ha. Yetkazib beruvchilar yukni Ivu omborimizga olib keladi: qabul qilamiz, o'lchaymiz, GS kod bilan belgilaymiz va bitta fura yoki konteynerga joylaymiz.")
+            "Ha. Yetkazib beruvchilar yukni Ivudagi omborga olib keladi: qabul qilamiz, o'lchaymiz, GS kod bilan belgilaymiz va bitta fura yoki konteynerga joylaymiz.")
 Q_REGION = ("Toshkentdan boshqa shaharga olib borasizmi?",
             "Ha, O'zbekistonning istalgan joyiga. Viloyatga yetkazish yuk va viloyatga qarab qo'shimcha hisoblanadi: shaharni so'rovda yozing.")
 Q_INS = ("Yuk sug'urtalanadimi?",
@@ -156,8 +156,8 @@ Q_GTD = ("Rasmiylashtirish qancha vaqt oladi?",
          "Hujjatlar to'liq bo'lsa, GTD 1 ish kunida chiqadi; amalda Yallama postida 2–5 kun.")
 Q_CERT = ("Sertifikat har doim kerakmi?",
           "Yo'q, TN VED kodiga bog'liq. Elektr tovarlar, bolalar tovarlari, kosmetika va oziq-ovqat uchun kerak va u yuk chiqarilishidan oldin tayyor bo'lishi shart.")
-Q_QUOTE_TIME = ("Taklif qancha vaqtda tayyor bo'ladi va qancha amal qiladi?",
-                "Yuk ro'yxati, hajm va og'irlik bo'lsa, yakuniy yozma taklif 1–2 ish kunida tayyor bo'ladi va 1 hafta amal qiladi.")
+Q_QUOTE_TIME = ("Yozma taklif qancha amal qiladi?",
+                "Yuk ro'yxati, hajm va og'irlikni bersangiz, yakuniy yozma taklif tayyorlaymiz. U 1 hafta amal qiladi.")
 Q_TRACK = ("Yuk yo'lda qayerdaligini qanday bilaman?",
            "Menejer har bosqichda xabar beradi: yuklash, chegara, tranzit, O'zbekiston posti. GSR'ning %BOT% Telegram boti ham bor.")
 Q_CNY = ("Xitoy Yangi yilida Ivu ombori ishlaydimi?",
@@ -189,7 +189,7 @@ CONTACT = ("contact", {"preset": "truck"})
 PAGES = {
     "home": {
         "title": "Xitoydan butun fura va konteyner O'zbekistonga | GSR FTL",
-        "desc": "Xitoydan O'zbekistonga faqat katta hajm: butun fura (150 m³, 29 t gacha), konteyner 2 800 $ dan, avia %AVIA_MIN% kg dan. To'lov yuk kelgandan keyin.",
+        "desc": "Xitoydan O'zbekistonga faqat katta hajm: butun fura (150 m³, 29 t gacha), temir yo'l konteyneri (20GP–45HQ), avia %AVIA_MIN% kg dan. To'lov yuk kelgandan keyin.",
         "og": "Xitoydan butun fura va konteyner", "og_sub": "Faqat katta hajm: FTL · 20GP · 40HQ · avia %AVIA_MIN% kg+",
         "eb": "GSR Logistics · katta yuklar yo'nalishi",
         "h1": "Xitoydan butun fura va konteyner.", "h1g": "Faqat katta hajm.",
@@ -204,7 +204,7 @@ PAGES = {
                           "link": ("page:truck", "Fura haqida")},
                          {"tag": "FCL · KONTEYNER", "h": "To'liq konteyner",
                           "p": "Temir yo'l bilan 20GP, 40GP, 40HQ yoki 45HQ: og'ir va hajmli partiyalar uchun eng tejamli yo'l. Ichidagi yuk yo'lda qayta yuklanmaydi.",
-                          "dl": [("20GP", "2 800–5 500 $"), ("40HQ", "5 200–6 800 $"), ("Muddat", "20–35 kun"), ("Og'irlik", "27 t gacha")],
+                          "dl": [("Turlari", "20GP, 40GP, 40HQ, 45HQ"), ("Narx", "so'rov bo'yicha"), ("Muddat", "20–35 kun"), ("Og'irlik", "27 t gacha")],
                           "link": ("page:container", "Konteyner narxlari")},
                          {"tag": "AIR · %AVIA_MIN% KG+", "h": "Katta avia partiya",
                           "p": "Shoshilinch partiyalar uchun: %AVIA_MIN% kg dan, Pekin, Urumchi va Guanchjoudan. Yuk mos bo'lsa, charter reys.",
@@ -212,7 +212,7 @@ PAGES = {
                           "link": ("avia", "Avia narxlari")},
                      ]}),
             ("calc", {"id": "calculator", "eb": "Hajm kalkulyatori", "h": "Yukingizga qaysi transport to'g'ri keladi?",
-                      "intro": "Hajm va og'irlikni kiriting: nechta fura yoki konteyner kerakligini va konteyner uchun taxminiy narxni darhol ko'rasiz."}),
+                      "intro": "Hajm va og'irlikni kiriting: nechta fura yoki konteyner kerakligini darhol ko'rasiz. Narxni yozma taklifda beramiz."}),
             ("cards", {"id": "why", "eb": "Nega GSR FTL", "h": "Katta yuk egasiga kerak bo'lgan hamma narsa bir joyda", "cols": 4,
                        "items": [
                            ("cash", "To'lov yuk kelgandan keyin", "100% to'lov yuk O'zbekistonga yetib kelgandan keyin qilinadi."),
@@ -221,7 +221,7 @@ PAGES = {
                            ("brief", "Bitta mas'ul menejer", "Birinchi so'rovdan omboringizga tushguncha bitta odam javob beradi: narx, hujjat, yo'ldagi holat."),
                            ("shield", "Bojxona o'zimizda", "10 xonali TN VED kodini tanlaymiz, boj va QQSni yuk jo'nashidan oldin hisoblaymiz."),
                            ("factory", "Xitoyda o'z jamoamiz", "Xitoy tilida gaplashadigan 4 xodim zavod bilan ishlaydi, yuklash va sifatni tekshiradi."),
-                           ("whs", "Ivuda o'z omborimiz", "Bir nechta zavod yukini omborda yig'ib, bitta fura yoki konteynerga joylaymiz."),
+                           ("whs", "Ivudagi ombor", "Bir nechta zavod yukini omborda yig'ib, bitta fura yoki konteynerga joylaymiz."),
                            ("doc", "Shartnoma va hujjatlar", "Shartnoma, invoys, packing list, CMR yoki SMGS, tranzit hujjatlari. Yuridik shaxslarga hisob-faktura."),
                        ]}),
             ("routes", {"id": "routes", "eb": "Marshrutlar", "h": "Xitoydan O'zbekistonga uch yo'l",
@@ -270,12 +270,12 @@ PAGES = {
                        "items": [
                            ("doc", "Paket yoki alohida", "Yo'l, bojxona, yetkazish va sug'urtani alohida yoki bitta paketda hisoblaymiz."),
                            ("pin", "Viloyatlar", "Toshkentdan tashqariga yetkazish yuk va viloyatga qarab qo'shimcha hisoblanadi."),
-                           ("cal", "Taklif 1 hafta", "Yozma taklif 1–2 ish kunida tayyor bo'ladi va 1 hafta amal qiladi."),
+                           ("cal", "Taklif 1 hafta", "Yozma taklif 1 hafta amal qiladi."),
                            ("cash", "To'lov keyin", "100% to'lov yuk kelgandan keyin: naqd, karta yoki hisob-faktura."),
                        ]}),
             ("prose", {"id": "when", "eb": "Fura yoki yig'ma yuk", "h": "Qachon butun fura foydali",
                        "html": "<p>Yig'ma yukda har bir m³ uchun to'laysiz va yuk boshqa mijozlar yuki bilan birga yuradi. Hajm katta bo'lganda butun fura yoki konteyner ko'pincha arzonga tushadi va yuk omborda boshqa partiyalarni kutmaydi.</p>"
-                               "<p>gsrlogistics.uz'dagi misol: 70 m³ mebel yig'ma yukda (150 $/m³) taxminan 10 500 $ turadi, bitta 40HQ konteynerda esa 5 200–6 800 $. Shu hajm uchun butun fura narxini ham taklifda yozib beramiz.</p>"
+                               "<p>Katta hajmda yig'ma yuk qimmatga tushadi: gsrlogistics.uz tarifida 70 m³ mebel yig'ma yukda (150 $/m³) taxminan 10 500 $ turadi. Shu hajm uchun butun fura va konteyner narxini taklifda yozib beramiz, solishtirib tanlaysiz.</p>"
                                "<h3>Butun fura to'g'ri keladi, agar:</h3><ul><li>yuk bitta zavoddan yoki Ivu omboridan bir vaqtda tayyor bo'lsa;</li>"
                                "<li>yukni boshqa yuklar bilan aralashtirish xavfli bo'lsa: shisha, texnika, qimmat tovar;</li>"
                                "<li>temir yo'l konteyneridan tezroq kerak bo'lsa;</li><li>yuk Toshkentdan boshqa shaharga, to'g'ridan-to'g'ri omboringizga borishi kerak bo'lsa.</li></ul>"}),
@@ -286,18 +286,18 @@ PAGES = {
     },
     "container": {
         "title": "Xitoydan konteyner: 20GP va 40HQ narxi, 20–35 kun | GSR FTL",
-        "desc": "Xitoyning istalgan stansiyasidan temir yo'l konteyneri: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $, 20–35 kun, 27 t gacha. To'lov yuk kelgandan keyin.",
+        "desc": "Xitoyning istalgan stansiyasidan temir yo'l konteyneri: 20GP, 40GP, 40HQ, 45HQ, 20–35 kun, 27 t gacha, narx so'rov bo'yicha. To'lov yuk kelgandan keyin.",
         "og": "Xitoydan konteyner O'zbekistonga", "og_sub": "20GP · 40GP · 40HQ · 45HQ · 20–35 kun",
         "eb": "FCL · Temir yo'l",
         "h1": "Xitoydan to'liq konteyner.", "h1g": "20GP dan 45HQ gacha.",
         "lead": "Og'ir va hajmli partiyalar uchun eng tejamli yo'l: Xitoyning istalgan stansiyasidan O'zbekistonning istalgan stansiyasigacha, Alashankou yoki Xorgos orqali. Konteyner ichidagi yuk yo'lda qayta yuklanmaydi.",
-        "kf": [("20GP", "2 800–5 500 $"), ("40HQ", "5 200–6 800 $"), ("Muddat", "20–35 kun"), ("Bepul", "14 kun, keyin 25 $/kun")],
+        "kf": [("Turlari", "20GP–45HQ, SOC"), ("Narx", "so'rov bo'yicha"), ("Muddat", "20–35 kun"), ("Bepul", "14 kun, keyin 25 $/kun")],
         "sections": [
-            ("table", {"id": "prices", "eb": "Narxlar", "h": "Konteyner narxlari",
-                       "intro": "Taxminiy narxlar gsrlogistics.uz'da 08.09.2026 holatiga e'lon qilingan. Temir yo'l tariflari har oy o'zgaradi: yakuniy narx so'rovdan keyin 1–2 kunda, taklif 1 hafta amal qiladi.",
-                       "head": ["Konteyner", "Hajm", "Og'irlik", "Narx, $"], "r": [3],
-                       "rows": [["<b>20GP</b><span>20 fut</span>", "~33 m³", "27 t gacha", "2 800–5 500"],
-                                ["<b>40GP / 40HQ</b><span>40 fut, HQ — baland</span>", "67–76 m³", "27 t gacha", "5 200–6 800"],
+            ("table", {"id": "prices", "eb": "Konteynerlar", "h": "Konteyner turlari va sig'imi",
+                       "intro": "Konteyner narxini so'rov bo'yicha aytamiz: temir yo'l tariflari tez-tez o'zgaradi. Yozma taklif 1 hafta amal qiladi.",
+                       "head": ["Konteyner", "Hajm", "Og'irlik", "Narx"], "r": [3],
+                       "rows": [["<b>20GP</b><span>20 fut</span>", "~33 m³", "27 t gacha", "so'rov bo'yicha"],
+                                ["<b>40GP / 40HQ</b><span>40 fut, HQ — baland</span>", "67–76 m³", "27 t gacha", "so'rov bo'yicha"],
                                 ["<b>45HQ</b><span>45 fut, baland</span>", "~86 m³", "27 t gacha", "so'rov bo'yicha"]],
                        "note": "Narx O'zbekistondagi stansiyagacha beriladi va konteyner turi, jo'natish stansiyasi, yuk og'irligi va mavsumga bog'liq. Konteyner 14 kun bepul, keyin kuniga 25 $. SOC (konteyner sizda qoladi) varianti ham bor."}),
             ("stages", {"id": "transit", "eb": "Muddat", "h": "20–35 kun: yuk qayerda qancha turadi",
@@ -316,8 +316,8 @@ PAGES = {
                                                  "Stansiyadan omboringizgacha yetkazish", "14 kundan keyin konteyner uchun kuniga 25 $",
                                                  "Tekshiruv va foto-hisobot (1 $/kg dan)", "Sug'urta (0,5% dan)"]), "bx": True}),
             ("prose", {"id": "example", "eb": "Misol", "h": "70 m³ mebel: konteyner yoki yig'ma yuk",
-                       "html": "<p>gsrlogistics.uz'dagi misol: 70 m³, 9 t mebel bitta 40HQ konteynerga sig'adi va taxminan 5 200–6 800 $ turadi, ya'ni m³ uchun 75–97 $. Shu yuk avtomobil yo'li bilan yig'ma yukda 150 $/m³ dan taxminan 10 500 $ bo'ladi.</p>"
-                               "<p>Konteyner 3 500 $ dan ko'proq tejaydi, lekin 1–2 hafta sekinroq. Temir yo'l ob-havoga bog'liq emas va Xorgosdagi fura navbatlarini chetlab o'tadi.</p>"}),
+                       "html": "<p>70 m³, 9 t mebel bitta 40HQ konteynerga sig'adi. Shu yuk avtomobil yo'li bilan yig'ma yukda gsrlogistics.uz tarifida 150 $/m³ dan taxminan 10 500 $ bo'ladi. Konteyner narxini so'rov bo'yicha hisoblab, ikkala variantni taklifda solishtirib beramiz.</p>"
+                               "<p>Konteyner odatda arzonroq, lekin 1–2 hafta sekinroq. Temir yo'l ob-havoga bog'liq emas va Xorgosdagi fura navbatlarini chetlab o'tadi.</p>"}),
             ("cards", {"id": "cargo", "eb": "Yuk turlari", "h": "Konteynerda nima tashiladi",
                        "items": [("gear", "Uskuna va ehtiyot qismlar", "Dastgohlar, ishlab chiqarish liniyalari, ehtiyot qismlar."),
                                  ("stack", "Xomashyo", "Mato, plastmassa granula, qog'oz, ruxsat etilgan kimyo, metall buyumlar."),
@@ -379,7 +379,7 @@ PAGES = {
         "eb": "Ish tartibi",
         "h1": "So'rovdan omboringizgacha.", "h1g": "6 qadam.",
         "lead": "Har bir yuk shartnoma, aniq narx va muddat bilan boshlanadi. To'lov 100% yuk kelgandan keyin, yuk yo'lda qayerdaligini esa bitta menejerdan bilasiz.",
-        "kf": [("To'lov", "100% yuk kelgandan keyin"), ("Taklif", "1–2 ish kunida, 1 hafta amal qiladi"), ("Sug'urta", "0,5% dan"), ("Hajm", "100+ fura va konteyner oyiga")],
+        "kf": [("To'lov", "100% yuk kelgandan keyin"), ("Taklif", "1 hafta amal qiladi"), ("Sug'urta", "0,5% dan"), ("Hajm", "100+ fura va konteyner oyiga")],
         "sections": [
             ("steps", {"id": "process", "eb": "Jarayon", "h": "Ish jarayoni", "items": "STEPS"}),
             ("cards", {"id": "extras", "eb": "Qo'shimcha xizmatlar", "h": "Xitoyda nazorat va qo'shimcha xizmatlar",
@@ -402,7 +402,7 @@ PAGES = {
     "yiwu": {
         "title": "Ivu — Toshkent: butun fura va konteyner Ivudan | GSR FTL",
         "desc": "Ivu (Yiwu) dan Toshkentga butun fura va konteyner: GSR'ning Ivudagi ombori, bir nechta yetkazib beruvchi yukini yig'ish, tekshiruv, hujjatlar va bojxona.",
-        "og": "Ivu → Toshkent: butun fura", "og_sub": "GSR ombori Ivuda · yig'ish · tekshiruv · bojxona",
+        "og": "Ivu → Toshkent: butun fura", "og_sub": "Ivuda qabul · yig'ish · tekshiruv · bojxona",
         "eb": "Marshrut · Ivu → Toshkent",
         "h1": "Ivudan Toshkentga", "h1g": "butun fura va konteyner.",
         "lead": "Ivu — Xitoyning eng katta ulgurji bozori, GSR'ning asosiy qabul ombori ham shu yerda. Bir nechta yetkazib beruvchining tovarini omborda yig'ib, bitta fura yoki konteynerga joylaymiz.",
@@ -410,14 +410,14 @@ PAGES = {
         "sections": [
             ("routes", {"id": "route", "eb": "Marshrut", "h": "Ivudan Toshkentgacha",
                         "items": [{"h": "Fura: Ivu — Toshkent", "meta": "Xorgos orqali, misol",
-                                   "stops": [("Ivu", "GSR ombori"), ("Sian", ""), ("Lanchjou", ""), ("Urumchi", ""), ("Xorgos", "chegara"),
+                                   "stops": [("Ivu", "ombor"), ("Sian", ""), ("Lanchjou", ""), ("Urumchi", ""), ("Xorgos", "chegara"),
                                              ("Olmaota", ""), ("Shimkent", ""), ("Toshkent", "Yallama orqali")]},
                                   {"h": "Konteyner: Ivu stansiyasi — Toshkent", "meta": "20–35 kun",
                                    "stops": [("Ivu", "stansiya"), ("Urumchi", ""), ("Alashankou / Xorgos", "chegara"), ("Saryog'och", ""), ("Toshkent", "terminal")]}]}),
             ("cards", {"id": "why-yiwu", "eb": "Nega Ivu", "h": "Ivu orqali yuborish qulay",
                        "cols": 4,
                        "items": [("store", "Bitta bozor, ko'p sotuvchi", "Kiyim, xo'jalik mollari, o'yinchoq, aksessuar: ko'p sotuvchidan bitta partiya yig'ish oson."),
-                                 ("whs", "GSR ombori", "Har bir sotuvchi yukni omborimizga olib keladi: qabul qilamiz, o'lchaymiz, GS kod bilan belgilaymiz."),
+                                 ("whs", "Ivudagi ombor", "Har bir sotuvchi yukni Ivudagi omborga olib keladi: qabul qilamiz, o'lchaymiz, GS kod bilan belgilaymiz."),
                                  ("cam", "Tekshiruv", "Yuklashdan oldin soni va sifatini tekshiramiz, foto-hisobot yuboramiz."),
                                  ("cont", "Fura yoki konteyner", "Ivudan ham fura, ham temir yo'l konteyneri jo'natiladi.")]}),
             ("addr", {"id": "warehouses", "eb": "Manzillar", "h": "Xitoydagi qabul manzillari",

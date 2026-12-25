@@ -4,9 +4,9 @@
 
 Key facts (December 2026):
 - Full truck (FTL): any truck type matched to the cargo, up to 150 m³ and 29 t (depends on type and axles). Pickup anywhere in China, delivery anywhere in Uzbekistan (regions priced extra). The border crossing is chosen by cargo type, price and congestion. Cargo is normally transshipped at the border; a direct truck without transshipment is available on request. Half a truck is possible but priced as a full truck. Waiting: 3 days free, then USD 100 per day. Price on request.
-- Rail container (FCL): 20GP, 40GP, 40HQ, 45HQ and SOC. Any Chinese station to any Uzbek station, via Alashankou–Dostyk or Khorgos–Altynkol, regular trains, 20–35 days, up to 27 t per container, cargo is not transshipped. Approximate prices to the destination station (gsrlogistics.uz, 2026-09-08): 20GP USD 2,800–5,500; 40HQ USD 5,200–6,800. Container free for 14 days, then USD 25 per day.
+- Rail container (FCL): 20GP, 40GP, 40HQ, 45HQ and SOC. Any Chinese station to any Uzbek station, via Alashankou–Dostyk or Khorgos–Altynkol, regular trains, 20–35 days, up to 27 t per container, cargo is not transshipped. Price to the destination station on request, because rail tariffs change often. Container free for 14 days, then USD 25 per day.
 - Air: from 200 kg, from Beijing, Urumqi and Guangzhou, 5–10 days, charter when the cargo suits. Details: https://avia.gsrlogistics.uz/
-- Payment: 100% after the cargo arrives; cash (UZS), bank card, or invoice for companies. Insurance from 0.5% of the cargo value. Quotes within 1–2 working days, valid for 1 week.
+- Payment: 100% after the cargo arrives; cash (UZS), bank card, or invoice for companies. Insurance from 0.5% of the cargo value. Written quotes are valid for 1 week.
 - Scale: 100+ trucks and containers a month; 400+ clients of GSR Logistics.
 - Customs in Uzbekistan: HS code selection, duty 0–30% (doubled without a certificate of origin), 12% VAT, documents, customs declaration.
 - In China: main warehouse in Yiwu (consolidation of several suppliers, inspection, labelling), receiving point in Guangzhou, Kashgar.
@@ -17,13 +17,13 @@ Key facts (December 2026):
 GSR FTL — GSR Logisticsʼning katta yuklar yoʻnalishi: Xitoydan Oʻzbekistonga butun fura (FTL), temir yoʻl konteyneri (20GP, 40HQ) va 200 kg dan katta avia partiyalar, bojxona rasmiylashtiruvi va hujjatlar bilan. Toshkent, 2018 dan beri.
 
 ### Xitoydan butun fura va konteyner Oʻzbekistonga | GSR FTL — https://ftl.gsrlogistics.uz/
-Xitoydan Oʻzbekistonga faqat katta hajm: butun fura (150 m³, 29 t gacha), konteyner 2 800 $ dan, avia 200 kg dan. Toʻlov yuk kelgandan keyin.
+Xitoydan Oʻzbekistonga faqat katta hajm: butun fura (150 m³, 29 t gacha), temir yoʻl konteyneri (20GP–45HQ), avia 200 kg dan. Toʻlov yuk kelgandan keyin.
 
 ### Xitoydan butun fura (FTL) Toshkent va viloyatlarga | GSR FTL — https://ftl.gsrlogistics.uz/fura-xitoydan/
 Xitoydan Oʻzbekistonga butun fura: 150 m³ va 29 t gacha, yukka mos har qanday tur, bojxona bilan. Kutish 3 kun bepul, toʻlov yuk kelgandan keyin.
 
 ### Xitoydan konteyner: 20GP va 40HQ narxi, 20–35 kun | GSR FTL — https://ftl.gsrlogistics.uz/konteyner-xitoydan/
-Xitoyning istalgan stansiyasidan temir yoʻl konteyneri: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $, 20–35 kun, 27 t gacha. Toʻlov yuk kelgandan keyin.
+Xitoyning istalgan stansiyasidan temir yoʻl konteyneri: 20GP, 40GP, 40HQ, 45HQ, 20–35 kun, 27 t gacha, narx soʻrov boʻyicha. Toʻlov yuk kelgandan keyin.
 
 ### Xitoy yukini rasmiylashtirish: boj, QQS, hujjatlar | GSR FTL — https://ftl.gsrlogistics.uz/bojxona/
 Fura va konteyner yuki uchun bojxona: TN VED kodi, boj 0–30%, QQS 12%, hujjatlar va yigʻim. Boj va soliqni yuk joʻnashidan oldin hisoblaymiz.
@@ -53,8 +53,8 @@ A: Konteyner odatda arzonroq, lekin temir yoʻlda 20–35 kun yuradi. Fura tezro
 Q: Toʻlov qanday qilinadi?
 A: Toʻlov 100% yuk kelgandan keyin. Naqd (soʻmda), bank kartasi yoki yuridik shaxslar uchun hisob-faktura orqali.
 
-Q: Taklif qancha vaqtda tayyor boʻladi va qancha amal qiladi?
-A: Yuk roʻyxati, hajm va ogʻirlik boʻlsa, yakuniy yozma taklif 1–2 ish kunida tayyor boʻladi va 1 hafta amal qiladi.
+Q: Yozma taklif qancha amal qiladi?
+A: Yuk roʻyxati, hajm va ogʻirlikni bersangiz, yakuniy yozma taklif tayyorlaymiz. U 1 hafta amal qiladi.
 
 Q: Yuk sugʻurtalanadimi?
 A: Ha, xohishingizga koʻra: yuk qiymatiga qarab 0,5% dan.
@@ -85,14 +85,14 @@ Q: Fura yuklash yoki tushirishda qancha kutadi?
 A: 3 kun bepul, keyin kuniga 100 $.
 
 Q: Bir nechta zavod yukini bitta furaga yigʻsa boʻladimi?
-A: Ha. Yetkazib beruvchilar yukni Ivu omborimizga olib keladi: qabul qilamiz, oʻlchaymiz, GS kod bilan belgilaymiz va bitta fura yoki konteynerga joylaymiz.
+A: Ha. Yetkazib beruvchilar yukni Ivudagi omborga olib keladi: qabul qilamiz, oʻlchaymiz, GS kod bilan belgilaymiz va bitta fura yoki konteynerga joylaymiz.
 
 Q: Toshkentdan boshqa shaharga olib borasizmi?
 A: Ha, Oʻzbekistonning istalgan joyiga. Viloyatga yetkazish yuk va viloyatga qarab qoʻshimcha hisoblanadi: shaharni soʻrovda yozing.
 
 ### Konteyner
 Q: Konteyner qancha turadi?
-A: Taxminan: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $ (gsrlogistics.uz, 08.09.2026). Temir yoʻl tariflari har oy oʻzgaradi, yakuniy narx soʻrovdan keyin 1–2 kunda beriladi.
+A: Narxni soʻrov boʻyicha aytamiz: temir yoʻl tariflari tez-tez oʻzgaradi. Narx konteyner turi, joʻnatish stansiyasi, yuk ogʻirligi va mavsumga bogʻliq va Oʻzbekistondagi stansiyagacha beriladi. Yozma taklif 1 hafta amal qiladi.
 
 Q: Qaysi konteyner turlari bor?
 A: 20GP, 40GP, 40HQ va 45HQ. Konteyner sizda qoladigan SOC varianti ham bor. Har bir konteynerga 27 t gacha yuklanadi.
@@ -143,13 +143,13 @@ A: Menejer har bosqichda xabar beradi: yuklash, chegara, tranzit, Oʻzbekiston p
 GSR FTL — направление крупных грузов GSR Logistics: целые фуры (FTL), ж/д контейнеры (20GP, 40GP, 40HQ, 45HQ) и авиапартии от 200 кг из Китая в Узбекистан, с растаможкой и документами. Оплата после прибытия груза. Ташкент, с 2018 года.
 
 ### Фуры и контейнеры из Китая в Узбекистан | GSR FTL — https://ftl.gsrlogistics.uz/ru/
-Из Китая в Узбекистан только крупные партии: целая фура (до 150 м³, 29 т), контейнер от 2 800 $, авиа от 200 кг. Оплата после прибытия груза.
+Из Китая в Узбекистан только крупные партии: целая фура (до 150 м³, 29 т), ж/д контейнер (20GP–45HQ), авиа от 200 кг. Оплата после прибытия груза.
 
 ### Фура из Китая (FTL) в Ташкент и регионы | GSR FTL — https://ftl.gsrlogistics.uz/ru/fura-iz-kitaya/
 Целая фура из Китая в Узбекистан: до 150 м³ и 29 т, любой тип под груз, с растаможкой. Простой 3 дня бесплатно, оплата после прибытия груза.
 
 ### Контейнер из Китая: цены 20GP и 40HQ, 20–35 дней | GSR FTL — https://ftl.gsrlogistics.uz/ru/kontejner-iz-kitaya/
-Ж/д контейнер с любой станции Китая в Узбекистан: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $, 20–35 дней, до 27 т. 14 дней бесплатно, оплата после прибытия груза.
+Ж/д контейнер с любой станции Китая в Узбекистан: 20GP, 40GP, 40HQ, 45HQ, 20–35 дней, до 27 т, цена по запросу. 14 дней бесплатно, оплата после прибытия груза.
 
 ### Растаможка грузов из Китая: пошлина, НДС, документы | GSR FTL — https://ftl.gsrlogistics.uz/ru/rastamozhka/
 Растаможка фур и контейнеров из Китая: код ТН ВЭД, пошлина 0–30%, НДС 12%, список документов, сбор за оформление. Считаем пошлину и налоги до отправки груза.
@@ -158,7 +158,7 @@ GSR FTL — направление крупных грузов GSR Logistics: ц
 Как работает GSR FTL: заявка, предложение, договор, погрузка, отслеживание, таможня и доставка. Оплата 100% после прибытия груза, страховка от 0,5%.
 
 ### Иу — Ташкент: фура и контейнер из Иу | GSR FTL — https://ftl.gsrlogistics.uz/ru/fura-iu-tashkent/
-Целые фуры и контейнеры из Иу (Yiwu) в Ташкент: склад GSR в Иу, консолидация грузов нескольких поставщиков, проверка, документы и растаможка.
+Целые фуры и контейнеры из Иу (Yiwu) в Ташкент: склад в Иу, консолидация грузов нескольких поставщиков, проверка, документы и растаможка.
 
 ### Гуанчжоу — Ташкент: фура и контейнер | GSR FTL — https://ftl.gsrlogistics.uz/ru/fura-guanchzhou-tashkent/
 Из Гуанчжоу и провинции Гуандун в Ташкент: целые фуры, контейнеры и авиа от 200 кг. Мебель, электроника, одежда. Пункт приёма GSR, растаможка.
@@ -179,8 +179,8 @@ A: Контейнер обычно дешевле, но идёт по желез
 Q: Как происходит оплата?
 A: Оплата 100% после прибытия груза. Наличными (в сумах), банковской картой или по счёт-фактуре для юрлиц.
 
-Q: За сколько готовится предложение и сколько оно действует?
-A: При наличии списка груза, объёма и веса итоговое письменное предложение готово за 1–2 рабочих дня и действует 1 неделю.
+Q: Сколько действует письменное предложение?
+A: Пришлите список груза, объём и вес, и мы подготовим итоговое письменное предложение. Оно действует 1 неделю.
 
 Q: Груз страхуется?
 A: Да, по желанию: от 0,5% стоимости груза.
@@ -211,14 +211,14 @@ Q: Сколько фура ждёт на погрузке или выгрузк�
 A: 3 дня бесплатно, далее 100 $ в сутки.
 
 Q: Можно собрать грузы нескольких фабрик в одну фуру?
-A: Да. Поставщики привозят груз на наш склад в Иу: принимаем, измеряем, маркируем GS-кодом и грузим в одну фуру или контейнер.
+A: Да. Поставщики привозят груз на склад в Иу: принимаем, измеряем, маркируем GS-кодом и грузим в одну фуру или контейнер.
 
 Q: Доставляете в другие города, кроме Ташкента?
 A: Да, в любую точку Узбекистана. Доставка в регион считается дополнительно — в зависимости от груза и региона: укажите город в заявке.
 
 ### Контейнер
 Q: Сколько стоит контейнер?
-A: Ориентировочно: 20GP 2 800–5 500 $, 40HQ 5 200–6 800 $ (gsrlogistics.uz, 08.09.2026). Ж/д тарифы меняются каждый месяц, итоговая цена — через 1–2 дня после заявки.
+A: Цену называем по запросу: ж/д тарифы часто меняются. Она зависит от типа контейнера, станции отправления, веса груза и сезона и указывается до станции в Узбекистане. Письменное предложение действует 1 неделю.
 
 Q: Какие типы контейнеров?
 A: 20GP, 40GP, 40HQ и 45HQ. Есть и вариант SOC, когда контейнер остаётся у вас. В каждый контейнер — до 27 т.
@@ -269,7 +269,7 @@ A: Менеджер сообщает о каждом этапе: погрузк�
 GSR FTL is the bulk cargo division of GSR Logistics: full truckloads (FTL), full rail containers (20GP, 40GP, 40HQ, 45HQ) and air shipments from 200 kg from China to Uzbekistan, with customs clearance and documents. Payment after arrival. Tashkent, since 2018.
 
 ### Full Truck & Container Shipping China to Uzbekistan | GSR FTL — https://ftl.gsrlogistics.uz/en/
-China to Uzbekistan, large shipments only: full trucks (up to 150 m³, 29 t), rail containers from $2,800, air from 200 kg. Pay after arrival.
+China to Uzbekistan, large shipments only: full trucks (up to 150 m³, 29 t), rail containers (20GP–45HQ), air from 200 kg. Pay after arrival.
 
 ### General
 Q: Do you take small shipments?
@@ -278,8 +278,8 @@ A: No. GSR FTL only handles full trucks, full containers and air shipments from 
 Q: How do I pay?
 A: 100% after the cargo arrives. Cash (in UZS), bank card, or invoice for companies.
 
-Q: How fast is the quote and how long is it valid?
-A: With the cargo list, volume and weight, the final written quote is ready in 1–2 working days and is valid for 1 week.
+Q: How long is a written quote valid?
+A: Send the cargo list, volume and weight, and we prepare the final written quote. It is valid for 1 week.
 
 Q: Truck or container: which is better?
 A: A container is usually cheaper but takes 20–35 days by rail. A truck is faster and goes door to door. We compare both in one quote.
@@ -314,7 +314,7 @@ A: Yes, anywhere in Uzbekistan. Delivery to a region is priced extra depending o
 
 ### Container
 Q: How much does a container cost?
-A: Approximately: 20GP $2,800–5,500, 40HQ $5,200–6,800 to the destination station (gsrlogistics.uz, 08.09.2026). Rail tariffs change monthly; the final price comes 1–2 days after your request.
+A: We quote it on request, because rail tariffs change often. It depends on the container type, departure station, cargo weight and season, and is given to the station in Uzbekistan. A written quote is valid for 1 week.
 
 Q: Which container types are available?
 A: 20GP, 40GP, 40HQ and 45HQ, plus SOC (shipper-owned, the container stays with you). Up to 27 t per container.
@@ -340,7 +340,7 @@ A: A foreign trade contract registered in the EEISVO (E-Contract) system, invoic
 GSR FTL 是 GSR Logistics 的大货运输事业部：从中国到乌兹别克斯坦的整车运输（FTL）、铁路整柜（20GP、40GP、40HQ、45HQ）和200公斤以上空运，含清关和单证。货到后付款。塔什干，2018年起。
 
 ### 中国至乌兹别克斯坦整车运输与铁路整柜 | GSR FTL — https://ftl.gsrlogistics.uz/zh/
-中国发往乌兹别克斯坦，只做大货：整车最大150立方米、29吨，20GP/40HQ铁路整柜2,800美元起，空运200公斤起。含清关，货到后付款。
+中国发往乌兹别克斯坦，只做大货：整车最大150立方米、29吨，20GP–45HQ铁路整柜，空运200公斤起。含清关，货到后付款。
 
 ### 基本问题
 Q: 你们接小件货吗？
@@ -349,8 +349,8 @@ A: 不接。GSR FTL 只做整车、整柜和200公斤以上空运。不足10立�
 Q: 怎么付款？
 A: 货物到达后100%付款。可用现金（苏姆）、银行卡，公司客户可凭发票付款。
 
-Q: 报价多久出来，有效期多久？
-A: 提供货物清单、体积和重量后，1–2个工作日内出具书面报价，有效期1周。
+Q: 书面报价有效期多久？
+A: 提供货物清单、体积和重量后，我们出具正式书面报价，有效期1周。
 
 Q: 整车还是集装箱更划算？
 A: 集装箱通常更便宜，但铁路需要20–35天。整车更快，可以门到门。我们在一份报价中对比两种方案。
@@ -385,7 +385,7 @@ A: 可以，送达乌兹别克斯坦任意地点。外州派送按货物和地�
 
 ### 集装箱
 Q: 集装箱运费多少？
-A: 参考价：20GP 2,800–5,500美元，40HQ 5,200–6,800美元，价格到乌兹别克斯坦车站（gsrlogistics.uz，2026-09-08）。铁路运价每月变动，最终价格在询价后1–2天给出。
+A: 铁路运价经常变动，所以集装箱价格按询价报出。价格取决于箱型、发运车站、货重和季节，报到乌兹别克斯坦车站。书面报价有效期1周。
 
 Q: 有哪些集装箱类型？
 A: 20GP、40GP、40HQ 和 45HQ，也可使用 SOC（货主自有箱）。每个集装箱最多装27吨。
@@ -408,5 +408,5 @@ A: 在乌兹别克斯坦外贸电子系统（EEISVO / E-Contract）登记的外�
 
 ### 中国供应商
 Q: 我是中国供应商，怎么把货交给你们？
-A: 把货送到我们的义乌仓库或广州收货点（地址见本页），并在每个箱子上写明乌兹别克斯坦客户的GS编码。整车或整柜也可以直接到工厂装货。
+A: 把货送到义乌仓库或广州收货点（地址见本页），并在每个箱子上写明乌兹别克斯坦客户的GS编码。整车或整柜也可以直接到工厂装货。
 

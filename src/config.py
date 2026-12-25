@@ -11,12 +11,13 @@ PARENT_ORG_ID = "https://gsrlogistics.uz/#organization"
 BUILD_DATE = "2026-12-15"
 PRICES_DATE = "2026-09-08"                  # date of the container prices published on gsrlogistics.uz
 
-# Rail container prices published on gsrlogistics.uz /xizmatlar/temir-yol-konteyner/ (approximate, change monthly).
+# Rail container prices are not published (owner, 2026-12-22, gsrlogistics.uz PR #32: quoted on request because they keep
+# changing). None = 'on request' on every page, in JSON-LD and in the load helper; put numbers back to print a range.
 # Max weight 27 t per container (owner, 2026-12-15).
 CONTAINERS = [
     # code, price from, price to (USD), max tonnes, volume m3 text
-    ("20GP", 2800, 5500, 27, "33"),
-    ("40HQ", 5200, 6800, 27, "67–76"),
+    ("20GP", None, None, 27, "33"),
+    ("40HQ", None, None, 27, "67–76"),
 ]
 RAIL_DAYS = "20–35"
 CONT_FREE_DAYS, CONT_DAY_USD = 14, 25        # container free days at destination, then USD per day (owner)
