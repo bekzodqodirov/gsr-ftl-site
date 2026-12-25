@@ -283,9 +283,18 @@ def mbar(c):
 
 
 # ---------------------------------------------------------------- heroes
+# Manifest rows whose price is on request (owner, 2026-12-25): the cell links to the quote form with that transport picked.
+MANIFEST_ASK = {"FTL": "truck", "40HQ": "container", "20GP": "container"}
+
+
 def manifest(c):
     M = c.T["manifest"]
-    rows = "".join(f'<div class="mf-r{" on" if on else ""}"><span class="mf-c">{code}</span><p>{t}<span>{s}</span></p><span class="t">{tt}</span></div>'
+
+    def cell(code, tt):
+        if code in MANIFEST_ASK:
+            return f'<a class="t ask" href="#quote" data-qm="{MANIFEST_ASK[code]}">{tt}</a>'
+        return f'<span class="t">{tt}</span>'
+    rows = "".join(f'<div class="mf-r{" on" if on else ""}"><span class="mf-c">{code}</span><p>{t}<span>{s}</span></p>{cell(code, tt)}</div>'
                    for code, t, s, tt, on in M["rows"])
     return (f'<div class="mf" role="group" aria-label="{esc(plain(M["h"]))}">'
             f'<div class="mf-h"><b>{svg.hex_mark(w=16, h=17)}{M["h"]}</b><span>{M["r"]}</span></div>'
@@ -489,7 +498,9 @@ def s_contact(c, d, cls, sid):
             f'<span><a href="mailto:{K.EMAIL}">{K.EMAIL}</a></span>'
             f'<span>{C["addr"]} · <a href="{K.YANDEX_MAP}" target="_blank" rel="noopener">{C["map"]}</a></span>'
             f'<span>{C["hours"]}</span></div>')
-    head = f'<p class="eb">{c.eb(d.get("eb") or C["eb"])}</p><h2 id="quote-h">{d.get("h") or C["h"]}</h2><p class="intro">{d.get("intro") or C["intro"]}</p>'
+    get = "".join(f"<li>{x}</li>" for x in C["get"])
+    head = (f'<p class="eb">{c.eb(d.get("eb") or C["eb"])}</p><h2 id="quote-h">{d.get("h") or C["h"]}</h2>'
+            f'<p class="intro">{d.get("intro") or C["intro"]}</p><ul class="ck qget">{get}</ul>')
     return band(f'<div class="cgrid"><div>{head}{mgr}{info}</div>{quote_form(c, d.get("preset", "truck"))}</div>', "inv", "quote", "quote-h")
 
 
