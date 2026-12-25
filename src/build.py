@@ -577,6 +577,8 @@ def ld_services(c):
                             "description": plain(c.T["city"].get(k, k)) + " → Tashkent"} for k, p, _ in K.FTL_PRICES]
     offers = []
     for code, lo, hi, t, m3 in K.CONTAINERS:
+        if lo is None or hi is None:
+            continue  # price on request: no Offer without a price
         offers.append({"@type": "Offer", "name": f"{code} rail container China → Tashkent", "priceCurrency": "USD",
                        "priceSpecification": {"@type": "PriceSpecification", "minPrice": lo, "maxPrice": hi, "priceCurrency": "USD",
                                               "unitText": "container", "validFrom": K.PRICES_DATE},
@@ -586,7 +588,9 @@ def ld_services(c):
     cont = {"@type": "Service", "@id": SVC["container"], "name": plain(L["cont_name"]), "description": plain(L["cont_desc"]),
             "serviceType": "Full container load (FCL) rail freight", "category": "Rail container freight, China to Uzbekistan",
             "provider": {"@id": ORG_ID}, "brand": {"@type": "Brand", "name": BRAND}, "inLanguage": lang, "url": url("container"),
-            "areaServed": {"@type": "Country", "name": "Uzbekistan"}, "offers": offers}
+            "areaServed": {"@type": "Country", "name": "Uzbekistan"}}
+    if offers:
+        cont["offers"] = offers
     cust = {"@type": "Service", "@id": SVC["customs"], "name": plain(L["cust_name"]), "description": plain(L["cust_desc"]),
             "serviceType": "Customs brokerage", "provider": {"@id": ORG_ID}, "inLanguage": lang, "url": url("customs"),
             "areaServed": {"@type": "Country", "name": "Uzbekistan"}}

@@ -2,9 +2,9 @@
 
 STEPS = [
     ("Request", "Send the cargo name, volume (m³), weight, factory city and the date the goods will be ready."),
-    ("Written quote", "Price, transit time, route and what the price includes within 1–2 working days. The quote is valid for 1 week."),
+    ("Written quote", "Price, transit time, route and what the price includes. The quote is valid for 1 week."),
     ("Contract and documents", "We sign a contract and help with the e-contract (EEISVO), invoice and packing list."),
-    ("Loading in China", "The truck or container comes to the factory, or the cargo is consolidated at our Yiwu warehouse. Inspection and photo report on request."),
+    ("Loading in China", "The truck or container comes to the factory, or the cargo is consolidated at the Yiwu warehouse. Inspection and photo report on request."),
     ("Tracking", "Your manager reports every stage: loading, border, transit, Uzbek customs post."),
     ("Customs, delivery, payment", "We clear customs in Uzbekistan and deliver to your warehouse. You pay 100% after the cargo arrives."),
 ]
@@ -30,8 +30,8 @@ T = {
         "h": "Cargo manifest", "r": "CN → UZ",
         "rows": [
             ("FTL", "Full truck, any type", "up to 150 m³ and 29 t", "price in quote", True),
-            ("40HQ", "Container, 40 ft", "67–76 m³ · up to 27 t", "$5,200–6,800", False),
-            ("20GP", "Container, 20 ft", "~33 m³ · up to 27 t", "$2,800–5,500", False),
+            ("40HQ", "Container, 40 ft", "67–76 m³ · up to 27 t", "price in quote", False),
+            ("20GP", "Container, 20 ft", "~33 m³ · up to 27 t", "price in quote", False),
             ("AIR", "Large air shipment", "from %AVIA_MIN% kg · Beijing, Urumqi, Guangzhou", "5–10 days", False),
         ],
         "foot_l": "Payment after arrival", "foot_r": "100%",
@@ -46,7 +46,7 @@ T = {
              "caps": ["Truck: up to 150 m³ and 29 t (by type and axles)", "40HQ: 67–76 m³, up to 27 t", "20GP: ~33 m³, up to 27 t", "Air: from %AVIA_MIN% kg"],
              "res_k": "Options for your cargo", "go": "Get a quote for this volume"},
     "js": {"truck": "truck", "truckSub": "up to 150 m³ / 29 t, your cargo only", "fromFmt": "from {}", "perAll": "in total",
-           "inQuote": "Price in quote", "quoteSub": "depends on the route", "contSub": "Rail, 20–35 days", "approx": "approx., 08.09.2026",
+           "inQuote": "Price in quote", "quoteSub": "depends on the route", "contSub": "Rail, 20–35 days", "approx": "approx.",
            "air": "Large air shipment", "airSub": "5–10 days, from %AVIA_MIN% kg", "airLink": "air prices",
            "lcl": "LCL / groupage", "lclSub": "Cheaper per m³ for small volumes",
            "tipSmall": "Below 10 m³ a full truck or container is expensive: groupage (LCL) is cheaper.",
@@ -64,7 +64,7 @@ T = {
               "note": "The button opens Telegram with a ready message; the site stores nothing. No Telegram? Call %TEL_H%.",
               "sent": "Message ready. If Telegram did not open, copy the text and send it:", "open": "Open Telegram", "copy": "Copy"},
     "contact": {"eb": "Get a quote", "h": "Get a written quote for your cargo",
-                "intro": "Send the cargo, volume and city: your manager replies with price, transit time and route in writing within 1–2 working days. The quote is valid for 1 week; you pay after the cargo arrives.",
+                "intro": "Send the cargo, volume and city: your manager replies with price, transit time and route in writing. The quote is valid for 1 week; you pay after the cargo arrives.",
                 "mgr_l": "Sales manager", "office_l": "Office",
                 "addr": "Tashkent, Shaykhontohur district, 27 Alisher Navoi street (next to Alisher Navoi metro)",
                 "map": "Map", "hours": "Monday–Saturday, 9:00–19:00 (Tashkent time)"},
@@ -87,7 +87,7 @@ T = {
            "truck_name": "Full truckload (FTL) from China to Uzbekistan",
            "truck_desc": "A truck carrying one client's cargo only (up to 150 m³ and 29 t, any type matched to the cargo): from anywhere in China to anywhere in Uzbekistan, with customs clearance. 100% payment after arrival.",
            "cont_name": "Rail container from China to Tashkent (20GP, 40HQ)",
-           "cont_desc": "Full container (20GP, 40GP, 40HQ, 45HQ) by rail via Kazakhstan, from any Chinese station to any Uzbek station: 20GP about $2,800–5,500, 40HQ $5,200–6,800, 20–35 days, up to 27 t.",
+           "cont_desc": "Full container (20GP, 40GP, 40HQ, 45HQ) by rail via Kazakhstan, from any Chinese station to any Uzbek station: 20–35 days, up to 27 t, price on request.",
            "cust_name": "Customs clearance (imports from China)",
            "cust_desc": "HS code selection, duty and 12% VAT calculated in advance, contract, invoice, certificates and customs declaration (GTD).",
            "audience": "Wholesale importers, distributors and manufacturers"},
@@ -97,9 +97,9 @@ T = {
 
 Key facts (December 2026):
 - Full truck (FTL): any truck type matched to the cargo, up to 150 m³ and 29 t (depends on type and axles). Pickup anywhere in China, delivery anywhere in Uzbekistan (regions priced extra). The border crossing is chosen by cargo type, price and congestion. Cargo is normally transshipped at the border; a direct truck without transshipment is available on request. Half a truck is possible but priced as a full truck. Waiting: 3 days free, then USD 100 per day. Price on request.
-- Rail container (FCL): 20GP, 40GP, 40HQ, 45HQ and SOC. Any Chinese station to any Uzbek station, via Alashankou–Dostyk or Khorgos–Altynkol, regular trains, 20–35 days, up to 27 t per container, cargo is not transshipped. Approximate prices to the destination station (gsrlogistics.uz, 2026-09-08): 20GP USD 2,800–5,500; 40HQ USD 5,200–6,800. Container free for 14 days, then USD 25 per day.
+- Rail container (FCL): 20GP, 40GP, 40HQ, 45HQ and SOC. Any Chinese station to any Uzbek station, via Alashankou–Dostyk or Khorgos–Altynkol, regular trains, 20–35 days, up to 27 t per container, cargo is not transshipped. Price to the destination station on request, because rail tariffs change often. Container free for 14 days, then USD 25 per day.
 - Air: from %AVIA_MIN% kg, from Beijing, Urumqi and Guangzhou, 5–10 days, charter when the cargo suits. Details: https://avia.gsrlogistics.uz/
-- Payment: 100% after the cargo arrives; cash (UZS), bank card, or invoice for companies. Insurance from 0.5% of the cargo value. Quotes within 1–2 working days, valid for 1 week.
+- Payment: 100% after the cargo arrives; cash (UZS), bank card, or invoice for companies. Insurance from 0.5% of the cargo value. Written quotes are valid for 1 week.
 - Scale: 100+ trucks and containers a month; 400+ clients of GSR Logistics.
 - Customs in Uzbekistan: HS code selection, duty 0–30% (doubled without a certificate of origin), 12% VAT, documents, customs declaration.
 - In China: main warehouse in Yiwu (consolidation of several suppliers, inspection, labelling), receiving point in Guangzhou, Kashgar.
@@ -124,7 +124,7 @@ Q_PAY = ("How do I pay?",
 Q_TRUCK_PRICE = ("How much does a full truck cost?",
                  "It depends on the loading city, border, truck type, cargo and season. We price each service (transport, customs, delivery, insurance) separately or as one package. The written quote is valid for 1 week. Send a request or message @%TG% on Telegram.")
 Q_CONT_PRICE = ("How much does a container cost?",
-                "Approximately: 20GP $2,800–5,500, 40HQ $5,200–6,800 to the destination station (gsrlogistics.uz, 08.09.2026). Rail tariffs change monthly; the final price comes 1–2 days after your request.")
+                "We quote it on request, because rail tariffs change often. It depends on the container type, departure station, cargo weight and season, and is given to the station in Uzbekistan. A written quote is valid for 1 week.")
 Q_WHICH = ("Truck or container: which is better?",
            "A container is usually cheaper but takes 20–35 days by rail. A truck is faster and goes door to door. We compare both in one quote.")
 Q_TRUCK_TYPES = ("What trucks do you have?",
@@ -151,8 +151,8 @@ Q_DOCS = ("Which documents are needed?",
           "A foreign trade contract registered in the EEISVO (E-Contract) system, invoice, packing list, CMR (truck) or SMGS (rail), certificate of origin and, if required, a certificate of conformity or sanitary (SES) conclusion. We help prepare them.")
 Q_INS = ("Is the cargo insured?",
          "Optional: from 0.5% of the cargo value.")
-Q_QUOTE_TIME = ("How fast is the quote and how long is it valid?",
-                "With the cargo list, volume and weight, the final written quote is ready in 1–2 working days and is valid for 1 week.")
+Q_QUOTE_TIME = ("How long is a written quote valid?",
+                "Send the cargo list, volume and weight, and we prepare the final written quote. It is valid for 1 week.")
 Q_AIR = ("Can I send a large shipment by air?",
          "Yes, from %AVIA_MIN% kg: from Beijing, Urumqi and Guangzhou, 5–10 days. Charter flights when the cargo suits. Details: <a href=\"https://avia.gsrlogistics.uz/en/\">avia.gsrlogistics.uz</a>.")
 Q_FIXED = ("Can I get a fixed price for monthly shipments?",
@@ -168,7 +168,7 @@ FAQ = [
 PAGES = {
     "home": {
         "title": "Full Truck & Container Shipping China to Uzbekistan | GSR FTL",
-        "desc": "China to Uzbekistan, large shipments only: full trucks (up to 150 m³, 29 t), rail containers from $2,800, air from %AVIA_MIN% kg. Pay after arrival.",
+        "desc": "China to Uzbekistan, large shipments only: full trucks (up to 150 m³, 29 t), rail containers (20GP–45HQ), air from %AVIA_MIN% kg. Pay after arrival.",
         "og": "Full trucks and containers from China", "og_sub": "Large shipments only: FTL · 20GP · 40HQ · air %AVIA_MIN% kg+",
         "eb": "GSR Logistics · bulk cargo division",
         "h1": "Full trucks and containers from China.", "h1g": "Large shipments only.",
@@ -178,12 +178,12 @@ PAGES = {
                      "intro": "We do not handle parcels or groupage. This division only works with full trucks, full containers and air shipments from %AVIA_MIN% kg.",
                      "items": [
                          {"tag": "FTL · TRUCK", "h": "Full truck", "dk": True,
-                          "p": "The truck carries only your cargo: from a factory in any Chinese city or from our Yiwu warehouse. The truck type is matched to the cargo.",
+                          "p": "The truck carries only your cargo: from a factory in any Chinese city or from the Yiwu warehouse. The truck type is matched to the cargo.",
                           "dl": [("Capacity", "up to 150 m³, 29 t"), ("Type", "any, matched to cargo"), ("From", "anywhere in China"), ("Price", "in the quote, valid 1 week")],
                           "link": ("#calculator", "Check your volume")},
                          {"tag": "FCL · CONTAINER", "h": "Full container",
                           "p": "By rail in 20GP, 40GP, 40HQ or 45HQ: the cheapest way for heavy and bulky lots. The cargo is not transshipped on the way.",
-                          "dl": [("20GP", "$2,800–5,500"), ("40HQ", "$5,200–6,800"), ("Transit", "20–35 days"), ("Weight", "up to 27 t")],
+                          "dl": [("Types", "20GP, 40GP, 40HQ, 45HQ"), ("Price", "on request"), ("Transit", "20–35 days"), ("Weight", "up to 27 t")],
                           "link": ("#routes", "Rail route")},
                          {"tag": "AIR · %AVIA_MIN% KG+", "h": "Large air shipment",
                           "p": "For urgent lots: from %AVIA_MIN% kg, from Beijing, Urumqi and Guangzhou. Charter when the cargo suits.",
@@ -191,7 +191,7 @@ PAGES = {
                           "link": ("avia", "Air prices")},
                      ]}),
             ("calc", {"id": "calculator", "eb": "Load calculator", "h": "Which transport fits your cargo?",
-                      "intro": "Enter volume and weight to see how many trucks or containers you need and an approximate container price."}),
+                      "intro": "Enter volume and weight to see how many trucks or containers you need. We give the price in a written quote."}),
             ("cards", {"id": "why", "eb": "Why GSR FTL", "h": "Everything a large shipper needs in one place", "cols": 4,
                        "items": [
                            ("cash", "Pay after arrival", "You pay 100% after the cargo arrives in Uzbekistan."),
@@ -200,7 +200,7 @@ PAGES = {
                            ("brief", "One account manager", "One person answers from your first request to unloading: price, documents, status."),
                            ("shield", "In-house customs", "We choose the 10-digit HS code and calculate duty and VAT before the cargo ships."),
                            ("factory", "Our team in China", "4 Chinese-speaking staff work with factories and check loading and quality."),
-                           ("whs", "Our Yiwu warehouse", "We consolidate several factories' goods into one truck or container."),
+                           ("whs", "Yiwu warehouse", "We consolidate several factories' goods into one truck or container."),
                            ("doc", "Contract and documents", "Contract, invoice, packing list, CMR or SMGS, transit documents. Invoices for companies."),
                        ]}),
             ("routes", {"id": "routes", "eb": "Routes", "h": "Three ways from China to Uzbekistan",

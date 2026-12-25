@@ -63,8 +63,10 @@ if (C) {
       if (n20) parts.push(n20 + ' × 20GP');
       set('o-cont-t', parts.join(' + '));
       set('o-cont-s', T.contSub);
-      const lo = n40 * P40[1] + n20 * P20[1], hi = n40 * P40[2] + n20 * P20[2];
-      set('o-cont-p', mrange(lo, hi) + '<small>' + T.approx + '</small>');
+      const priced = P20 && P40 && P20[1] != null && P40[1] != null;
+      set('o-cont-p', priced
+        ? mrange(n40 * P40[1] + n20 * P20[1], n40 * P40[2] + n20 * P20[2]) + '<small>' + T.approx + '</small>'
+        : T.inQuote + '<small>' + T.quoteSub + '</small>');
       /* air: only for loads a plane makes sense for */
       const kg = w * 1000;
       show('o-air', kg >= C.aviaMin && w <= 10);
